@@ -1,0 +1,1 @@
+Welcome to the unofficial FSU beamer theme template wiki! It is a custom-tailored beamer theme for poster and presentation purposes that matches the Florida State colors. It has been built on a similar idea of the `CambridgeUS` theme.
